@@ -1,9 +1,0 @@
-make a grid of applets
-
-add a template for creating custom ones
-
-make slider modern
-
-add good colors
-
-give applets shadow
