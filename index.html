@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Homepage</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
     <style>
         ::-webkit-scrollbar {
             width: 0px;
@@ -18,13 +21,14 @@
         }
 
         body {
+            font-family: 'Comfortaa', sans-serif;
             background-image: linear-gradient(to right top, #ff0076, #590fb7);
             background-attachment: fixed;
         }
     </style>
 </head>
 
-<body class="min-h-full font-mono text-white overflow-y-auto">
+<body class="min-h-full text-white overflow-y-auto">
 
     <header class="flex flex-col items-center pt-10 md:pt-12">
         <h1 class="text-4xl md:text-6xl mb-2 md:mb-4 font-bold text-center">
@@ -161,18 +165,18 @@
                             class="w-10 h-10 opacity-80 group-hover:opacity-100 transition-opacity">
                         <img src="https://cdn.simpleicons.org/rust/white"
                             class="w-10 h-10 opacity-80 group-hover:opacity-100 transition-opacity">
-                        <img src="https://cdn.simpleicons.org/nvidia/white" title="CUDA"
+                        <img src="https://cdn.simpleicons.org/go/white" title="Go"
                             class="w-10 h-10 opacity-80 group-hover:opacity-100 transition-opacity">
                     </div>
                     <h3 class="text-xl font-bold text-gray-100 mb-2">Systems Engineering</h3>
                     <p class="text-sm text-[#ddd] leading-relaxed">
-                        Low-level development focusing on memory safety and performance.
+                        Compiled languages focusing on memory safety and performance.
                     </p>
                     <div class="mt-4 flex flex-wrap gap-2">
                         <span class="text-xs font-mono bg-white/10 px-2 py-1 rounded">C/C++</span>
                         <span class="text-xs font-mono bg-white/10 px-2 py-1 rounded">Zig</span>
                         <span class="text-xs font-mono bg-white/10 px-2 py-1 rounded">Rust</span>
-                        <span class="text-xs font-mono bg-white/10 px-2 py-1 rounded">Cuda</span>
+                        <span class="text-xs font-mono bg-white/10 px-2 py-1 rounded">Go</span>
                     </div>
                 </div>
 
@@ -183,7 +187,9 @@
                             class="w-10 h-10 opacity-80 group-hover:opacity-100 transition-opacity">
                         <img src="https://cdn.simpleicons.org/pytorch/white"
                             class="w-10 h-10 opacity-80 group-hover:opacity-100 transition-opacity">
-                        <img src="https://cdn.simpleicons.org/pandas/white"
+                        <img src="https://cdn.simpleicons.org/numpy/white" title="NumPy"
+                            class="w-10 h-10 opacity-80 group-hover:opacity-100 transition-opacity">
+                        <img src="https://cdn.simpleicons.org/nvidia/white" title="CUDA"
                             class="w-10 h-10 opacity-80 group-hover:opacity-100 transition-opacity">
                     </div>
                     <h3 class="text-xl font-bold text-gray-100 mb-2">Machine Learning</h3>
@@ -194,6 +200,7 @@
                         <span class="text-xs font-mono bg-white/10 px-2 py-1 rounded">Python</span>
                         <span class="text-xs font-mono bg-white/10 px-2 py-1 rounded">PyTorch</span>
                         <span class="text-xs font-mono bg-white/10 px-2 py-1 rounded">NumPy</span>
+                        <span class="text-xs font-mono bg-white/10 px-2 py-1 rounded">CUDA</span>
                     </div>
                 </div>
 
@@ -286,8 +293,8 @@
                         Game scripting, formal specification and more.
                     </p>
                     <div class="mt-4 flex flex-wrap gap-2">
-                        <span class="text-xs font-mono bg-white/10 px-2 py-1 rounded">TLA+</span>
                         <span class="text-xs font-mono bg-white/10 px-2 py-1 rounded">GodotScript</span>
+                        <span class="text-xs font-mono bg-white/10 px-2 py-1 rounded">TLA+</span>
                         <span class="text-xs font-mono bg-white/10 px-2 py-1 rounded">Haskell</span>
                     </div>
                 </div>
